@@ -1,0 +1,3 @@
+LIBRARY "_wardrobesort.dll"
+EXPORTS
+    luaopen__wardrobesort
